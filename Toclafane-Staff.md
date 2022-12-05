@@ -13,7 +13,7 @@ Shoots red lasers when far away from the target, deploys the spikes and rams int
 
 Requires Mythril Anvil.
 
-## Preview video:
+## Preview video
 
 [![Toclafane staff showcase video](https://img.youtube.com/vi/U0ijGN_CWnU/0.jpg)](https://www.youtube.com/watch?v=U0ijGN_CWnU)
 
