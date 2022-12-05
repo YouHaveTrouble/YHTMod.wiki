@@ -1,3 +1,6 @@
+# Information
+* [Steam workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=2897350075)
+
 # Content
 ## Weapons
 ### Melee
