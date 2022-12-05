@@ -1,1 +1,9 @@
-Welcome to the YHTMod wiki!
+# Content
+## Weapons
+### Melee
+* [Copper Sword On A Stick](https://github.com/YouHaveTrouble/YHTMod/wiki/Copper-Sword-On-A-Stick)
+* [Katana (Vanilla item)](https://github.com/YouHaveTrouble/YHTMod/wiki/Katana-(Vanilla-item))
+### Ranged
+* [Mithril Pebble of Pig Smiting](https://github.com/YouHaveTrouble/YHTMod/wiki/Mithril-Pebble-of-Pig-Smiting)
+### Summon
+* [Toclafane Staff](https://github.com/YouHaveTrouble/YHTMod/wiki/Toclafane-Staff)
