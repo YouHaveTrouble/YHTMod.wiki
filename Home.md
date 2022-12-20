@@ -12,3 +12,7 @@
 * [Arcane Missle](https://github.com/YouHaveTrouble/YHTMod/wiki/Arcane-Missle)
 ### Summon
 * [Toclafane Staff](https://github.com/YouHaveTrouble/YHTMod/wiki/Toclafane-Staff)
+
+# Changes
+
+* Plantera drops 60-80 chlorophyte ore
